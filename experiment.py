@@ -1,4 +1,8 @@
-"""Reproducible CPS843 experiment. Run python experiment.py."""
+# ============================================================
+# Final Project - Robust Handwritten Digit Recognition Using HOG, Support Vector Machines and Convolutional Neural Networks
+# Name: Azman Nazim, Paul Kabbya
+# Date: 2026-12-16
+# ============================================================
 from pathlib import Path
 import json, copy, csv
 import numpy as np
